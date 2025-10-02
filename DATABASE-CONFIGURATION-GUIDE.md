@@ -848,7 +848,6 @@ net start | findstr MySQL
 
 - **MySQL Documentation:** https://dev.mysql.com/doc/
 - **HikariCP (Connection Pool):** https://github.com/brettwooldridge/HikariCP
-- **PoSMP GitHub:** https://github.com/TheCodingLawyer/posmp
 - **SQL Tutorial:** https://www.w3schools.com/sql/
 
 ---
