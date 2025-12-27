@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Quick Navigation
+## Quick Navigation
 
 ### Getting Started
 - **[[Installation]]** - Install PoSMP on your server
@@ -16,6 +16,7 @@
 - **[[Commands]]** - Complete command reference (100+ commands)
 - **[[Permissions]]** - All permissions explained (150+ permissions)
 - **[[Placeholders]]** - 70+ placeholders for customization
+- **[[Changelog]]** - Version history and updates
 
 ### Help & Support
 - **[[Troubleshooting]]** - Solutions to common issues
@@ -24,7 +25,7 @@
 
 ---
 
-## 📖 Documentation
+## Documentation
 
 For the most comprehensive documentation, visit our [GitHub Repository](https://github.com/TheCodingLawyer/Better-DonutSMP-PoSMP):
 
@@ -35,25 +36,45 @@ For the most comprehensive documentation, visit our [GitHub Repository](https://
 
 ---
 
-## ⚙️ Compatibility
+## Compatibility
 
 - **Minecraft:** 1.19.x - 1.21.x
-- **Server Types:** Paper (recommended), Spigot, Purpur
-- **Dependencies:** Vault (required), PlaceholderAPI (optional)
-- **Works with:** EssentialsX, CMI, LuckPerms, TAB plugin
+- **Server Types:** Leaf 1.21.4, Paper (recommended), Spigot, Purpur, and all Paper forks
+- **Dependencies:** Vault (required), PlaceholderAPI (optional), Skript 2.9.5+ (optional)
+- **Works with:** EssentialsX, CMI, LuckPerms, TAB plugin, LPC
 
 ---
 
-## 📞 Support
+## Whats New in v1.4.0
+
+**Major Features:**
+- Skript addon support for custom scripting
+- FILE storage history system (no database required)
+- Team deletion GUI with confirmation
+- Complete transaction details with item breakdown
+
+**Bugs Fixed:**
+- History GUI crash with FILE storage
+- Chat logging IOException
+- Double team leave messages
+- Color code rendering issues
+- All pagination and detail viewing now works
+
+See [[Changelog]] for complete version history.
+
+---
+
+## Support
 
 **Need help?**
 1. Check the [[FAQ]] for common questions
 2. Review [[Troubleshooting]] for solutions
-3. Contact through your purchase platform
+3. Visit [[Changelog]] for version updates
+4. Contact through your purchase platform
 
 ---
 
-**Version:** 1.3.2 | **Author:** Jinpo | **License:** © Jinpo. All rights reserved.
+**Version:** 1.4.0 | **Author:** Jinpo | **License:** © Jinpo. All rights reserved.
 
 ---
 

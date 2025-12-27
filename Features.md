@@ -4,7 +4,7 @@ PoSMP includes **25+ integrated features** organized into 6 categories. This pag
 
 ---
 
-## 🏠 Core Features
+## Core Features
 
 ### Home System
 Set multiple homes with customizable limits and teleportation.
@@ -88,7 +88,7 @@ Player preference management through intuitive interface.
 
 ---
 
-## 💰 Economy & Currency
+## Economy & Currency
 
 ### Crystal Currency
 Custom currency system integrated throughout the plugin.
@@ -184,7 +184,7 @@ Automatic item price calculation and management.
 
 ---
 
-## 👥 Social & Communication
+## Social & Communication
 
 ### Enhanced Chat System
 Advanced chat formatting with multiple channels.
@@ -241,7 +241,7 @@ Automatic AFK detection and management.
 
 ---
 
-## 🛠️ Utility Features
+## Utility Features
 
 ### Random Teleport (RTP)
 Random location teleportation with biome system.
@@ -343,7 +343,7 @@ Custom player list display.
 
 ---
 
-## ⚙️ Essential Commands
+## Essential Commands
 
 ### PoSMP Essentials
 46+ admin commands prefixed with `/p` to avoid conflicts.
@@ -374,7 +374,7 @@ See [[Commands]] for complete list.
 
 ---
 
-## 🎁 Advanced Features
+## Advanced Features
 
 ### Crates System
 Customizable crate rewards system.
@@ -457,21 +457,69 @@ Admin enderchest viewing and management.
 
 ---
 
-## 📊 Feature Summary
+## Developer Features
+
+### Skript Addon (NEW in v1.4.0)
+
+Full integration with Skript plugin for custom scripting without Java knowledge.
+
+**Key Features:**
+- Custom event for team creation
+- Expressions for player teams and crystals
+- Effect to create teams programmatically
+- Condition to check team membership
+- Optional dependency (gracefully disabled if not present)
+- Server owners can customize PoSMP without coding
+
+**Requires:** Skript 2.9.5+ (optional)
+
+**Available Syntax:**
+
+Events:
+- `on posmp team create` - Fires when team is created
+
+Expressions:
+- `%player%'s posmp team` - Get player's team name (text)
+- `%player%'s crystals` - Get/modify player's crystal balance (number)
+
+Effects:
+- `create posmp team named %string% for %player%` - Create a team
+
+Conditions:
+- `%player% is in a posmp team` - Check if player has team
+- `%player% is not in a posmp team` - Check if player has no team
+
+**Example Script:**
+```
+on posmp team create:
+    broadcast "%player% created team %event-text%!"
+    add 1000 to player's crystals
+    give diamond to player
+    send "&6Welcome to team management!" to player
+```
+
+**Script Location:** `plugins/Skript/scripts/`
+
+**Reload Command:** `/sk reload scriptname`
+
+---
+
+## Feature Summary
 
 | Category | Feature Count | Status |
 |----------|--------------|--------|
-| Core | 4 | ✅ Active |
-| Economy | 5 | ✅ Active |
-| Social | 3 | ✅ Active |
-| Utility | 5 | ✅ Active |
-| Essentials | 46+ commands | ✅ Active |
-| Advanced | 5 | ✅ Active |
+| Core | 4 | Active |
+| Economy | 5 | Active |
+| Social | 3 | Active |
+| Utility | 5 | Active |
+| Essentials | 46+ commands | Active |
+| Advanced | 5 | Active |
+| Developer | 1 | Active (v1.4.0+) |
 | **Total** | **25+ Features** | **Ready** |
 
 ---
 
-## ⚙️ Feature Control
+## Feature Control
 
 All features can be enabled/disabled in `features.yml`:
 
@@ -491,7 +539,7 @@ See [[Configuration#Master Feature Control]] for details.
 
 ---
 
-## 🔧 Feature Configuration
+## Feature Configuration
 
 Each feature has its own configuration file in `plugins/PoSMP/features/`:
 
@@ -504,7 +552,7 @@ See [[Configuration]] for detailed guides.
 
 ---
 
-## ✨ Coming Soon
+## Coming Soon
 
 Features in development:
 - Multi-language support (10 languages)

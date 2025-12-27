@@ -2,11 +2,11 @@
 
 Complete configuration guide for PoSMP.
 
-> **📖 Full Documentation:** For detailed configuration examples, see the [Complete Documentation](https://github.com/TheCodingLawyer/Better-DonutSMP-PoSMP/blob/main/DOCUMENTATION.md#configuration-guide) on GitHub.
+> **Full Documentation:** For detailed configuration examples, see the [Complete Documentation](https://github.com/TheCodingLawyer/Better-DonutSMP-PoSMP/blob/main/DOCUMENTATION.md#configuration-guide) on GitHub.
 
 ---
 
-## 📂 Configuration Files
+## Configuration Files
 
 All configuration files are located in `plugins/PoSMP/`
 
@@ -31,7 +31,7 @@ plugins/PoSMP/
 
 ---
 
-## 🎛️ Master Feature Control
+## Master Feature Control
 
 ### `features.yml`
 
